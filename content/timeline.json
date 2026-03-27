@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "id": "site-launch",
+      "date": "2026-03-28",
+      "title": "임팩트닷커리어 사이트 오픈",
+      "description": "커뮤니티 웹사이트가 오픈되었어요. 앞으로 모든 프로그램 일정과 아카이빙을 이곳에서 확인하세요.",
+      "type": "milestone"
+    },
+    {
+      "id": "meet-now-1",
+      "date": "2026-03-30",
+      "title": "우리 지금 만나 1회차",
+      "subtitle": "티타임",
+      "description": "현직자 박정웅님(임팩트얼라이언스)과의 티타임. '무엇이든 물어보세요' 컨셉의 자유로운 수다 타임.",
+      "type": "program",
+      "programSlug": "meet-now",
+      "roundNumber": 1,
+      "time": "19:00",
+      "location": "성수동",
+      "featuredPerson": "박정웅 (임팩트얼라이언스)"
+    },
+    {
+      "id": "connect-start",
+      "date": "2026-04-15",
+      "title": "서로 연결 시작",
+      "subtitle": "슬랙 인터뷰 릴레이 오픈",
+      "description": "슬랙 NEW 채널에서 현직자 인터뷰 릴레이 시작. 파도타기 태그로 정보가 쌓이는 형태.",
+      "type": "program",
+      "programSlug": "connect"
+    },
+    {
+      "id": "what-you-want-1",
+      "date": "2026-04-18",
+      "title": "네가 진짜로 원하는 일이 뭐야",
+      "subtitle": "임팩트 커리어 워크숍",
+      "description": "커리어 자기 발견 + 개인화된 넥스트 스텝 수립. 패널토크(직무 전환 경험자 3인 + 커리어 시작 3인) → 자기 발견 → 계획 수립.",
+      "type": "program",
+      "programSlug": "what-you-want",
+      "time": "14:00-17:00",
+      "location": "헤이그라운드 세미나실"
+    },
+    {
+      "id": "meet-now-2",
+      "date": "2026-04-27",
+      "title": "우리 지금 만나 2회차",
+      "subtitle": "콘텐츠",
+      "description": "콘텐츠가 있는 회차. 현직자를 먼저 섭외하고 현직자 중심으로 콘텐츠를 기획해요.",
+      "type": "program",
+      "programSlug": "meet-now",
+      "roundNumber": 2,
+      "time": "19:00"
+    },
+    {
+      "id": "meet-now-3",
+      "date": "2026-05-18",
+      "title": "우리 지금 만나 3회차",
+      "subtitle": "티타임",
+      "description": "가볍게 만나 이야기 나누는 티타임 회차.",
+      "type": "program",
+      "programSlug": "meet-now",
+      "roundNumber": 3,
+      "time": "19:00"
+    },
+    {
+      "id": "random-career-talk-1",
+      "date": "2026-05-29",
+      "title": "나의 커리어 이야기",
+      "subtitle": "랜덤 커리어 대화",
+      "description": "로테이션 소개팅 포맷으로 다양한 현직자를 만나 가까운 거리에서 커리어 이야기를 나누는 시간. 현직자 4명, 참여자 10명.",
+      "type": "program",
+      "programSlug": "random-career-talk",
+      "roundNumber": 1,
+      "time": "19:00-21:00",
+      "location": "헤이그라운드 서울숲점 10층"
+    },
+    {
+      "id": "get-closer-day1",
+      "date": "2026-06-27",
+      "title": "친해지길 바라 (1일차)",
+      "subtitle": "1박2일 오프라인",
+      "description": "말과 글이 아닌 몸으로! 경찰과 도둑, 운동회, 요리, 그림 등 다양한 활동으로 친밀감을 형성해요.",
+      "type": "program",
+      "programSlug": "get-closer"
+    },
+    {
+      "id": "get-closer-day2",
+      "date": "2026-06-28",
+      "title": "친해지길 바라 (2일차)",
+      "subtitle": "1박2일 오프라인",
+      "description": "1박2일 프로그램의 둘째 날.",
+      "type": "program",
+      "programSlug": "get-closer"
+    },
+    {
+      "id": "meet-now-4",
+      "date": "2026-06-29",
+      "title": "우리 지금 만나 4회차",
+      "subtitle": "콘텐츠",
+      "description": "콘텐츠가 있는 회차. 현직자 중심 기획.",
+      "type": "program",
+      "programSlug": "meet-now",
+      "roundNumber": 4,
+      "time": "19:00"
+    },
+    {
+      "id": "meet-now-5",
+      "date": "2026-07-27",
+      "title": "우리 지금 만나 5회차",
+      "subtitle": "티타임",
+      "description": "가볍게 만나 이야기 나누는 티타임 회차.",
+      "type": "program",
+      "programSlug": "meet-now",
+      "roundNumber": 5,
+      "time": "19:00"
+    }
+  ]
+}
