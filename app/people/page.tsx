@@ -34,7 +34,7 @@ export default function PeoplePage() {
           임팩트닷커리어 Slack에서 100명 이상의 멤버들과 이야기 나눠보세요.
         </p>
         <a
-          href="https://impactcareer.slack.com"
+          href="https://impactcareercommunity.slack.com"
           target="_blank"
           rel="noopener noreferrer"
           className="mt-4 inline-flex items-center gap-2 rounded-full px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:opacity-90"

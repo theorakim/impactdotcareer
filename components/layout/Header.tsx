@@ -7,7 +7,7 @@ export default function Header() {
           <span>.career</span>
         </h1>
         <a
-          href="https://impactcareer.slack.com"
+          href="https://impactcareercommunity.slack.com"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Slack 워크스페이스 열기"
