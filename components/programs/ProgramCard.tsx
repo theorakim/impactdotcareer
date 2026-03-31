@@ -49,13 +49,8 @@ export default function ProgramCard({ program }: ProgramCardProps) {
             </div>
           )}
 
-          {/* 하단: 담당 리더 + 다음 회차 */}
+          {/* 하단: 다음 회차 */}
           <div className="mt-3 flex items-center gap-3 text-xs">
-            {program.leaders && program.leaders.length > 0 && (
-              <span className="text-[#9CA3AF]">
-                담당: {program.leaders.join(", ")}
-              </span>
-            )}
             {nextDate && (
               <span className="font-medium" style={{ color: "#FF4200" }}>
                 다음 회차 {nextDate}

@@ -97,12 +97,6 @@ export default async function ProgramDetailPage({
               <dd className="text-[#6B7280]">{program.targetAudience}</dd>
             </div>
           )}
-          {program.leaders && program.leaders.length > 0 && (
-            <div className="flex gap-3">
-              <dt className="w-16 shrink-0 text-[#9CA3AF]">담당</dt>
-              <dd className="text-[#6B7280]">{program.leaders.join(", ")}</dd>
-            </div>
-          )}
         </dl>
       </div>
 

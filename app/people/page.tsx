@@ -31,7 +31,7 @@ export default function PeoplePage() {
           함께하고 싶다면
         </h3>
         <p className="mt-2 text-sm text-[#6B7280]">
-          임팩트닷커리어 Slack에서 100명 이상의 멤버들과 이야기 나눠보세요.
+          임팩트닷커리어 Slack에서 2,000명 이상의 멤버들과 이야기 나눠보세요.
         </p>
         <a
           href="https://impactcareercommunity.slack.com"

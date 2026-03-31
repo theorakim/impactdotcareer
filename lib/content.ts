@@ -247,6 +247,9 @@ interface LeaderFrontmatter {
   programs?: string[];
   image?: string;
   organization?: string;
+  keywords?: string[];
+  linkedin?: string;
+  website?: string;
 }
 
 /**
@@ -289,6 +292,11 @@ export function getLeaders(): Leader[] {
         programs: fm.programs,
         organization: fm.organization,
         profileImage: fm.image,
+        keywords: fm.keywords,
+        links: (fm.linkedin || fm.website) ? {
+          linkedin: fm.linkedin,
+          website: fm.website,
+        } : undefined,
       };
     });
   } catch {

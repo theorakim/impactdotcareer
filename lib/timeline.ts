@@ -2,19 +2,22 @@ import type { TimelineEvent } from "@/types";
 import timelineData from "@/content/timeline.json";
 
 /**
- * 타임라인 이벤트 목록을 반환합니다.
- * content/timeline.json에서 데이터를 읽어옵니다.
- * 각 이벤트의 status를 오늘 날짜 기준으로 계산합니다.
+ * 타임라인 이벤트를 날짜순 정렬하여 반환합니다 (status 미포함).
+ * status는 클라이언트에서 현재 시간 기준으로 동적 계산합니다.
  */
 export function getTimelineEvents(): TimelineEvent[] {
+  return (timelineData.events as TimelineEvent[]).sort(
+    (a, b) => new Date(a.date).getTime() - new Date(b.date).getTime()
+  );
+}
+
+/**
+ * 이벤트 목록에 현재 날짜 기준으로 status를 계산하여 붙입니다.
+ */
+export function computeTimelineStatus(events: TimelineEvent[]): TimelineEvent[] {
   const today = new Date();
   today.setHours(0, 0, 0, 0);
 
-  const events = (timelineData.events as TimelineEvent[]).sort(
-    (a, b) => new Date(a.date).getTime() - new Date(b.date).getTime()
-  );
-
-  // 오늘 또는 가장 가까운 미래 이벤트 찾기
   let activeIndex = -1;
   for (let i = 0; i < events.length; i++) {
     const eventDate = new Date(events[i].date);
@@ -39,13 +42,4 @@ export function getTimelineEvents(): TimelineEvent[] {
           ? "active"
           : "upcoming",
   }));
-}
-
-/**
- * active 이벤트의 id를 반환합니다 (자동 스크롤용).
- */
-export function getActiveEventId(): string | null {
-  const events = getTimelineEvents();
-  const active = events.find((e) => e.status === "active");
-  return active?.id ?? null;
 }

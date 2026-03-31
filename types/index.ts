@@ -61,6 +61,7 @@ export interface Leader {
   programs?: string[]; // 담당 프로그램 slug 배열
   organization?: string;
   profileImage?: string;
+  keywords?: string[];
   links?: {
     linkedin?: string;
     instagram?: string;

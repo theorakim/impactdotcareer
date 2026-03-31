@@ -9,7 +9,7 @@ export default function ProgramsPage() {
       <div className="mb-6">
         <h2 className="text-xl font-bold text-[#111827]">프로그램</h2>
         <p className="mt-1 text-sm text-[#6B7280]">
-          임팩트닷커리어가 운영하는 프로그램들
+          임팩트닷커리어 커뮤니티가 운영하는 프로그램들
         </p>
       </div>
       <div className="space-y-3">

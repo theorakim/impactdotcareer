@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Round } from "@/types";
 
 interface RoundCardProps {
@@ -40,6 +41,26 @@ export default function RoundCard({ round }: RoundCardProps) {
       )}
       {!isPast && !round.summary && (
         <p className="mt-1 text-xs text-[#D1D5DB]">coming soon</p>
+      )}
+
+      {/* 사진 */}
+      {round.photos && round.photos.length > 0 && (
+        <div className="mt-2 grid grid-cols-2 gap-2">
+          {round.photos.map((photo, i) => (
+            <div
+              key={photo}
+              className="relative aspect-[4/3] overflow-hidden rounded-md"
+            >
+              <Image
+                src={photo}
+                alt={`${round.title} 사진 ${i + 1}`}
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 45vw, 300px"
+              />
+            </div>
+          ))}
+        </div>
       )}
     </div>
   );

@@ -1,16 +1,23 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import type { TimelineEvent } from "@/types";
+import { computeTimelineStatus } from "@/lib/timeline";
 import TimelineItem from "./TimelineItem";
 
 interface TimelineProps {
   events: TimelineEvent[];
-  activeEventId?: string | null;
 }
 
-export default function Timeline({ events, activeEventId }: TimelineProps) {
+export default function Timeline({ events }: TimelineProps) {
   const containerRef = useRef<HTMLUListElement>(null);
+
+  // 클라이언트 현재 시간 기준으로 status 계산
+  const eventsWithStatus = useMemo(() => computeTimelineStatus(events), [events]);
+  const activeEventId = useMemo(
+    () => eventsWithStatus.find((e) => e.status === "active")?.id ?? null,
+    [eventsWithStatus]
+  );
 
   useEffect(() => {
     if (!activeEventId || !containerRef.current) return;
@@ -19,7 +26,6 @@ export default function Timeline({ events, activeEventId }: TimelineProps) {
       `[data-event-id="${activeEventId}"]`
     );
     if (target) {
-      // 약간의 딜레이를 줘서 렌더링 완료 후 스크롤
       setTimeout(() => {
         target.scrollIntoView({ behavior: "smooth", block: "center" });
       }, 100);
@@ -57,7 +63,7 @@ export default function Timeline({ events, activeEventId }: TimelineProps) {
       ref={containerRef}
       className="relative ml-1.5 space-y-6 border-l-2 border-[#E5E7EB]"
     >
-      {events.map((event) => (
+      {eventsWithStatus.map((event) => (
         <TimelineItem key={event.id} event={event} />
       ))}
     </ul>
