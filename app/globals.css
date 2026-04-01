@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: 'Chilgok';
+  src: url('/fonts/Chilgok_Cye.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   --color-primary: #FF4200;
   --color-secondary: #E53B00;
@@ -23,6 +30,7 @@
   --color-border: var(--color-border);
   --color-surface: var(--color-surface);
   --font-pretendard: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+  --font-chilgok: "Chilgok", "Nanum Pen Script", cursive;
 }
 
 body {

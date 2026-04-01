@@ -1,3 +1,4 @@
+import Link from "next/link";
 import LeaderCard from "@/components/people/LeaderCard";
 import { getLeaders } from "@/lib/content";
 
@@ -23,6 +24,64 @@ export default function PeoplePage() {
             <LeaderCard key={leader.id} leader={leader} />
           ))}
         </div>
+
+        {/* 기획노트 진입 카드 */}
+        <Link href="/people/notes" className="group mt-4 block">
+          <div
+            className="relative overflow-hidden rounded-xl p-4 shadow-sm transition-shadow group-hover:shadow-md"
+            style={{
+              backgroundColor: "#FFFBEB",
+              backgroundImage:
+                "repeating-linear-gradient(transparent, transparent 31px, #F3E8C0 31px, #F3E8C0 32px)",
+              backgroundPositionY: "8px",
+            }}
+          >
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2.5">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#8B7355"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 20h9" />
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+                </svg>
+                <div>
+                  <p
+                    className="text-base text-[#3D2E1C]"
+                    style={{ fontFamily: "var(--font-chilgok)" }}
+                  >
+                    리더들의 기획노트
+                  </p>
+                  <p className="text-xs text-[#8B7355]">
+                    왜 시작했고, 무엇을 꿈꾸는지
+                  </p>
+                </div>
+              </div>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#8B7355"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="transition-transform group-hover:translate-x-0.5"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5l7 7-7 7" />
+              </svg>
+            </div>
+          </div>
+        </Link>
       </div>
 
       {/* Slack 조인 CTA */}
